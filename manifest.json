@@ -1,0 +1,9 @@
+{
+  "id": "banjarbaru-gis-toolkit",
+  "name": "Banjarbaru GIS Toolkit",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "Create and manage GIS grid notes and land-use change logs.",
+  "author": "Local project",
+  "isDesktopOnly": false
+}
